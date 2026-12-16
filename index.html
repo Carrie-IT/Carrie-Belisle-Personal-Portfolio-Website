@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  </head>
+  <body>
+ <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-light fixed-top fs-4">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-1" href="#">Carrie Belisle Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title fs-2" id="offcanvasNavbarLabel">Carrie Belisle Portfolio</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active mx-lg-5" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-5" href="about.html">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link mx-lg-5" href="projects.html">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link mx-lg-5" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+<!-- END NAVBAR -->
+
+<main>
+  
+  <!-- Section 1 -->
+    <section id="home">
+      <div class="center-column">
+      <div class="card-wrapper">
+      <h3>Welcome to my online portfolio</h3>
+      <h1>My name is Carrie Belisle!</h1>
+      <h3>And I'm a <span>UCF Graduate</span></h3>
+      <div class="home-image">
+          <img src="CB_HomeImg.PNG" alt="">
+      <p>I developed this Portfolio to showcase the lifechanging experiences that my undergraduate career has consisted of. <br>I hope you find this project truly inspiring and have a sense of how this journey molded me into the person I am today.</p>
+  
+  <div class="action-bar">
+  <div class="social-media">
+    <a href="https://linkedin.com"><i class="fa-brands fa-linkedin-in"></i></a>
+  <a href="https://github.com"><i class="fa-brands fa-github"></i></a>
+  </div>
+  <a href="contact.html" class="btn">Contact Me</a>
+</div>
+    </div>
+  </div>
+    </section>
+
+
+    <!-- Section 2 -->
+    <section id="about">
+      <div class="center-column">
+     <h2 class="heading">About <span>Me</span></h2>
+     <img src="CB_HomeImg.PNG" alt="Description" class="center-img">
+        <h3>Humble Beginnings</h3>
+        <p>Ms. Carrie Belisle began her academic journey at Eastern Florida State College (EFSC), where she earned her Associate of Arts degree in 2021. Through the Direct-Connect to UCF program, she successfully transferred to the University of Central Florida, where she completed her Bachelor of Arts in International Relations and Comparative Politics, with a minor in Terrorism Studies.</p>
+        <p>During her time at UCF, Ms. Belisle was inducted into the Political Science National Honor Society in 2022 and was selected as an Intelligence Community Centers for Academic Excellence (IC CAE) Scholar in 2023—recognitions that reflect her academic excellence and commitment to the field.</p>
+        <p>Since graduating in 2024, she has focused on personal growth and actively seeks opportunities to strengthen her professional development.</p>
+        <a href="about.html" class="btn">Read More</a>
+       </div>
+       </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="projects">
+    <h2 class="heading">Academic <span>Projects</span></h2>
+          <div class="projects-container">
+            <div class="projects-box">
+              <i class="fa-solid fa-people-group"></i>
+              <h3>Yemen National Intelligence Estimate</h3>
+              <p>Participated in a nine-person team analyzing the humanitarian crisis in Yemen and how the increasing amount of people who are in need of assistance will grow worse within the next few years.</p>
+              <a href="projects.html" class="btn">Read More</a>
+            </div>
+
+            <div class="projects-box">
+              <i class="fa-solid fa-users-between-lines"></i>
+              <h3>(OPEC) National Intelligence Estimate</h3>
+              <p>Collaborated in a seven-person team analyzing the environmental, economic, and security implications of OPEC (The Organization of Petroleum Exporting Countries) oil cuts and its negative effects on the U.S.</p>
+              <a href="projects.html" class="btn">Read More</a>
+            </div>
+
+            <div class="projects-box">
+              <i class="fa-solid fa-file-word"></i>
+              <h3>Threat Profiling Report</h3>
+              <p>I composed a 14-page threat profile on the Oath Keepers' involvement in the January 6th insurrection and their chances of carrying out another attack after the 2024 presidental election.</p>
+              <a href="projects.html" class="btn">Read More</a>
+            </div>
+          </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section id="contact-form">
+      <h2 class="heading">Contact <span>Me</span></h2>
+
+          <form action="https://formspree.io/f/mgayeyeq" method="POST">
+            <div class="input-box">
+        <input type="text" placeholder="Your Name" name="name" autocomplete="off" required>
+       <input type="email" placeholder="Email Address" name="email" autocomplete="off" required>
+            </div>
+
+            <div class="input-box">
+              <input type="text" placeholder="Phone Number" name="phone" autocomplete="off" required>
+              <input type="text" placeholder="Subject" name="subject" autocomplete="off" required>
+            </div>
+            <textarea name="message" id="" cols="30" rows="10" placeholder="Your Message" autocomplete="off" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+          <div class="button-container">
+            <button type="submit">Send Message</button>
+          </div>
+          </form>
+   <script>
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      window.location.reload();
+    }
+  });
+</script>
+</section>
+</main>
+
+    <footer>
+      <div class="footerContainer">
+            <div class="socialIcons">
+              <a href="https://linkedin.com"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="footerNav">
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            
+      
+
+          </div>
+           <script src="footer.js"></script>
+           </body>
+           </html>
+          
+            <!--<div class="footerBottom">
+              <p>Copyright &copy; 2026 by Carrie Belisle | All Rights Reserved.</p>
+            </div>
+           div class="footer-iconTop">
+            <a href="#home"><i class="fa-solid fa-angle-up"></i></a>
+          </div>
+          </footer>
+  </body>
+</html>
+
+ 
+
+<script scr="script.js"></script>
+
+</body>
+  
+
+        <!-- SCROLL REVEAL-->
+        <!--script src="https://unpkg.com/scrollreveal"></script>
+      
+        <!-- TYPED JS-->
+        <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<head>
+  <!-- SCRIPT JS -->
+  <script src="script.js" defer></script>
+</head>
+  
+</body>
+</html>
